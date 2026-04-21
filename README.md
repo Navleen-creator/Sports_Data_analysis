@@ -40,5 +40,5 @@ To clean, standardize, and analyze sports membership data for an international e
 - Built a dynamic reporting structure for decision-making
 - Improved data consistency and usability for reporting
 
-## 🔹 Dashboard Preview
-(Add your screenshots here)
+## 🔹Preview
+[View SS](SS)
